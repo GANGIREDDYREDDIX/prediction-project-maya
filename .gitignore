@@ -205,3 +205,21 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Node
+node_modules/
+frontend-react/node_modules/
+npm-debug.log*
+
+# React build
+frontend-react/build/
+
+# Backend venv
+backend/.venv/
+backend/.venv-1/
+
+# Database
+*.db
+
+# macOS
+.DS_Store
